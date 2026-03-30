@@ -8,11 +8,11 @@
 - Expected: Report shows "✓ Module A: PASS (matches plan)"
 - Verify: correctness.md created, terminal summary shown
 
-### Scenario 2: Test Fails (Gap)
+### Scenario 2: Test Fails (Contradiction)
 - Plan testability: "Module B correct if test_b passes"
 - Test result: test_b FAIL
-- Expected: Report shows "✗ Module B: FAIL (gap detected)"
-- Verify: correctness.md flags the gap
+- Expected: Report shows "✗ Module B: FAIL (contradicts plan)"
+- Verify: correctness.md flags the contradiction between plan and implementation
 
 ### Scenario 3: Math Module (Numerical Bounds)
 - Plan: "Module C correct if error < 0.01"
