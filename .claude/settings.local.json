@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:support.claude.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(git -c http.sslVerify=false clone https://github.com/obra/superpowers.git /tmp/superpowers)",
+      "Bash(gh repo:*)",
+      "Bash(curl -s https://api.github.com/repos/anthropics/skills)",
+      "Bash(curl -s https://api.github.com/repos/anthropics/skills/contents)",
+      "Bash(git -c http.sslVerify=false clone https://github.com/anthropics/skills.git /tmp/anthropic-skills)",
+      "Bash(git -c http.proxy=http://127.0.0.1:7897 -c http.sslVerify=false clone https://github.com/anthropics/skills.git /tmp/anthropic-skills)",
+      "Bash(gh auth:*)",
+      "Read(//tmp/**)",
+      "Bash(GIT_SSL_BACKEND=openssl git -c http.proxy=http://127.0.0.1:7897 -c http.sslVerify=false push)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(ls -la \"c:\\\\SecretStorage\\\\Project\\\\got_skill\\\\.claude\\\\skills\"\" 2>/dev/null || echo \"Directory check \")"
+    ]
+  }
+}
